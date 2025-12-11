@@ -1,0 +1,128 @@
+.head{
+    display: flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+}
+.about11{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    margin: 20px;
+    margin-top: 50px;
+    align-items:flex-start;
+    height: 100%;
+    width: 45vw;
+    max-width: 1200px;
+    text-align:justify;
+    color: #C3C3C5;
+    font-weight:lighter;
+}
+.contain1{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contain{
+    height:100%;
+    max-width: 1200px;
+    width: 45vw;
+    background-color:transparent;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.h1{
+  color:#6DE8EA;
+}
+.con1{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #353739;
+    height: 120px;
+    width: 130px;
+    font-weight:lighter;
+    border:1px solid #F8D47A;
+    color: #C3C3C5;
+}
+.but{
+    background-color: white;
+    color: black;
+    height: 50px;
+    width: 150px;
+    border: 0px;
+    text-align: center;
+    border-radius: 10px;
+    max-width: 1200px;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+/* Button.css */
+.bright-button {
+  background-color:#353739;
+  padding: 12px 24px;
+  border:1px solid #F8D47A;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top:30px;
+  text-decoration:none;
+}
+
+/* Bright hover effect */
+.bright-button:hover {
+  box-shadow: 0 0 5px #F8D47A;
+  transform: scale(1.05);
+  border-color:#F8D47A;
+}
+.con1:hover{
+  box-shadow: 0 0 20px #F8D47A;
+  transform: scale(1.05);
+  border-color:#F8D47A;
+}
+
+.but1{
+    display: none;
+}
+@media (max-width:768px){
+    .contain{
+        display:none;
+    }
+    .about11{
+        display: flex;
+        height: 100%;
+        width: 100vw;
+        text-align: justify;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-left: 10px;
+        margin: 10px;
+        padding-right: 10px;
+    }
+    .bright-button{
+        display: none;
+    }
+    .but11{
+        display: flex;
+        margin-left:35% ;
+    background-color:#353739;
+  color: #C3C3C5;
+  padding: 12px 24px;
+  border:1px solid #F8D47A;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.but11:hover{
+    box-shadow: 0 0 5px #F8D47A;
+  transform: scale(1.05);
+  border-color:#F8D47A;
+}
+}

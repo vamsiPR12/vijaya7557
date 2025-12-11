@@ -1,0 +1,258 @@
+.about-container {
+  background-color: black;
+  color: #f8d47a;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero-section {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+              url("https://i.imgur.com/8PV4NNY.jpeg") center/cover;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hero-section h1 span {
+  color: white;
+}
+
+.hero-section p {
+  max-width: 700px;
+  margin: auto;
+  color: #ddd;
+  font-size: 1.2rem;
+}
+
+/* STORY */
+.story-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 10%;
+  flex-wrap: wrap;
+}
+
+.story-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.story-section img {
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(248, 212, 122, 0.4);
+  margin-top: 20px;
+}
+
+.story-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.story-content p {
+  color: #e2e2e2;
+  line-height: 1.7;
+}
+
+/* MISSION & VISION */
+.mission-vision-section {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 80px 10%;
+  flex-wrap: wrap;
+}
+
+.mission-box,
+.vision-box {
+  background: #111;
+  border-radius: 20px;
+  padding: 30px;
+  width: 40%;
+  min-width: 300px;
+  box-shadow: 0 0 15px rgba(248, 212, 122, 0.3);
+}
+
+.mission-box h3,
+.vision-box h3 {
+  color: #f8d47a;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+/* VALUES */
+.values-section {
+  text-align: center;
+  padding: 80px 10%;
+  background-color: #0a0a0a;
+}
+
+.values-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.value-card {
+  background: #111;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(248, 212, 122, 0.4);
+}
+
+.value-card i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #f8d47a;
+}
+
+.value-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* TEAM */
+.team-section {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.team-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.team-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.team-card {
+  background: #111;
+  border-radius: 20px;
+  width: 250px;
+  padding: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px rgba(248, 212, 122, 0.3);
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(248, 212, 122, 0.5);
+}
+
+.team-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* WHY CHOOSE US */
+.choose-section {
+  padding: 80px 10%;
+  text-align: center;
+  background: #0a0a0a;
+}
+
+.choose-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.choose-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.choose-card {
+  background: #111;
+  border-radius: 20px;
+  padding: 30px;
+  width: 300px;
+  box-shadow: 0 0 15px rgba(248, 212, 122, 0.3);
+  transition: all 0.3s ease;
+}
+
+.choose-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(248, 212, 122, 0.5);
+}
+
+/* CTA */
+.cta-section {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #111, black);
+}
+
+.cta-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.cta-section p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.cta-section button {
+  background-color: #f8d47a;
+  border: none;
+  padding: 14px 35px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-section button:hover {
+  background-color: #e9c45f;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .mission-box,
+  .vision-box {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .story-section {
+    flex-direction: column;
+  }
+
+  .story-section img {
+    width: 100%;
+  }
+}

@@ -1,0 +1,221 @@
+/* ---------- Layout ---------- */
+.calc-page {
+  height: 100%;
+  display: flex;
+  width:80vw;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  background: transparent;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Calculator Card ---------- */
+.calc-card {
+  background:#353739;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  padding: 28px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Header ---------- */
+.calc-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.calc-header h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #F8D47A;
+}
+
+.calc-icon {
+  width: 28px;
+  height: 28px;
+  color: #F8D47A;
+}
+
+/* ---------- Form ---------- */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  color: #F8D47A;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  background-color: #f9fafb;
+}
+
+input:focus,
+select:focus {
+  color: #353739;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ---------- Button ---------- */
+.calc-btn {
+  width: 100%;
+  background-color: #F8D47A;
+  color: #353739;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  padding: 11px;
+  border-radius: 8px;
+  margin-top: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.calc-btn:hover {
+  background-color: #F8D47A;
+  box-shadow: 0 4px 16px #F8D47A(37, 99, 235, 0.3);
+}
+
+/* ---------- Result Card ---------- */
+.result-card {
+  background: #353739;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px #F8D47A(0, 0, 0, 0.1);
+  padding: 28px;
+  width: 100%;
+  max-width: 380px;
+  text-align: left;
+  animation: fadeIn 0.5s ease both;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.result-header h2 {
+  color: #F8D47A;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.result-icon {
+  width: 28px;
+  height: 28px;
+  color: #F8D47A;
+}
+
+/* ---------- Breakdown ---------- */
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+  background-color: black;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.break-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.break-item.total {
+  border-top: 1px solid #cbd5e1;
+  padding-top: 10px;
+  font-weight: 600;
+}
+
+.label {
+  color: #475569;
+}
+
+.value {
+  font-weight: 500;
+  color: #fff;
+}
+
+.value.profit {
+  color: #059669;
+}
+
+.value.total-value {
+  color: #1d4ed8;
+}
+
+/* ---------- Plan Info ---------- */
+.plan-info {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: center;
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ---------- Responsiveness ---------- */
+@media (max-width: 768px) {
+  .calc-page {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .calc-card,
+  .result-card {
+    max-width: 100%;
+  }
+
+  .result-card {
+    animation: fadeUp 0.5s ease both;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

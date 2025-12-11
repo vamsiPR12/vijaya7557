@@ -1,0 +1,28 @@
+.img{
+    height: 70vh;
+    width: 100vw !important;
+    margin-top: 20px;
+    background-size: cover;
+}
+.item{
+    width: 100vw;
+}
+.cap1{
+    color:white;
+    font-size: bold;
+    font-size:30px;
+}
+.cap{
+    color: black;
+    font-size: bold;
+    font-size: 20px;
+}
+.div{
+    text-align: center;
+     color: #F8D47A;
+    font-size: bold;
+    font-size: 20px;
+    height: 100px;
+    width: 100px;
+    background-color: white;
+}

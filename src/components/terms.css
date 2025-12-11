@@ -1,0 +1,13 @@
+.div{
+    background-color: black;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+}
+.img{
+    height:100%;
+    width: 60vw;
+}

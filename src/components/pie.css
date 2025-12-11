@@ -1,0 +1,78 @@
+.pie-container {
+  text-align: center;
+  font-family: sans-serif;
+  margin: 20px;
+  font-family: bold;
+}
+.pp{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    align-items: center;
+    width:600px;
+}
+.pie-chart {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #FFD700 0% 20%,      /* Gold */
+    #4CAF50 20% 60%,     /* Real Estate */
+    #FF9800 60% 90%,     /* Dairy Farm */
+    #8BC34A 90% 100%     /* Agriculture */
+  );
+  margin: 0 auto;
+  position: relative;
+}
+
+.pie-chart::after {
+  content: '';
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  background: #fff;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.legend {
+  width: 300px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.legend div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.legend span {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  border-radius: 3px;
+}
+
+.gold { background: #FFD700; }
+.realestate { background: #4CAF50; }
+.dairyfarm { background: #FF9800; }
+.agriculture { background: #8BC34A; }
+
+@media (max-width:768px){
+  .pie-chart{
+    display: flex;
+    width: 150px;
+    height: 100px;
+  }
+  .pp{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    width:600px;
+}
+}

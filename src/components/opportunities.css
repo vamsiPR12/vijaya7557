@@ -1,0 +1,240 @@
+.investment-page {
+  background-color: #000;
+  color: #F8D47A;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Header */
+.investment-header {
+  margin-bottom: 50px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.investment-header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.investment-header p {
+  color: #f9e7a1;
+  font-size: 1.1rem;
+}
+
+/* Investment Cards */
+.investment-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 70px;
+}
+
+.investment-card {
+  background: #111;
+  border-radius: 20px;
+  width: 45vw;
+  max-width: 600px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(248, 212, 122, 0.25);
+  transition: all 0.4s ease;
+}
+
+.investment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 35px rgba(248, 212, 122, 0.5);
+}
+
+.investment-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid rgba(248, 212, 122, 0.3);
+}
+
+.card-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.card-content h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(248, 212, 122, 0.3);
+  padding-bottom: 5px;
+}
+
+.investment-details p {
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.features {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+.features li {
+  color: #fbeaa4;
+  margin: 5px 0;
+}
+
+.invest-btn {
+  display: block;
+  width: 100%;
+  background-color: transparent;
+  border: 2px solid #F8D47A;
+  color: #F8D47A;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.invest-btn:hover {
+  background-color: #F8D47A;
+  color: #000;
+  box-shadow: 0 0 15px #F8D47A;
+}
+
+/* Process Section */
+.process-section {
+  margin-top: 40px;
+}
+
+.process-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.process-flow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+  gap: 20px;
+}
+
+.process-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(248, 212, 122, 0.1);
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+.process-card:nth-child(1) { animation-delay: 0.2s; }
+.process-card:nth-child(2) { animation-delay: 0.4s; }
+.process-card:nth-child(3) { animation-delay: 0.6s; }
+.process-card:nth-child(4) { animation-delay: 0.8s; }
+.process-card:nth-child(5) { animation-delay: 1s; }
+
+.flow-line {
+  position: absolute;
+  right: -25px;
+  top: 50%;
+  width: 40px;
+  height: 2px;
+  background: #F8D47A;
+  transform: translateY(-50%);
+  animation: growLine 1s ease forwards;
+}
+
+@keyframes growLine {
+  from { width: 0; }
+  to { width: 40px; }
+}
+
+.process-card h3 {
+  color: #C7A03D;
+  margin-bottom: 5px;
+}
+
+.process-card h4 {
+  margin-bottom: 8px;
+}
+
+/* Why Choose Us Section */
+.why-section {
+  margin-top: 80px;
+}
+
+.why-section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.why-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.why-card {
+  background: #111;
+  border-radius: 15px;
+  width: 250px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(248, 212, 122, 0.1);
+  transition: all 0.4s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(248, 212, 122, 0.4);
+}
+
+.why-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #F8D47A;
+}
+
+.why-card p {
+  color: #f9e7a1;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .investment-card {
+    width: 85%;
+  }
+
+  .process-flow {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flow-line {
+    display: none;
+  }
+
+  .why-card {
+    width: 85%;
+  }
+}

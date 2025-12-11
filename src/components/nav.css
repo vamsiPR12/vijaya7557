@@ -1,0 +1,91 @@
+/* Navbar base styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color:black;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100vw;
+  padding-right: 5px;
+}
+.r{
+  font-family: 'Times New Roman', Times, serif;
+}
+.img1{
+    border-radius: 50%;
+    height: 75px;
+    width:75px;
+    margin-right: 20px;
+    background-color:black;
+}
+/* Brand/logo */
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 20px;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  font-size:12px;
+  margin-right: 40px;
+}
+
+/* Remove underline */
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.nav-links li a:hover {
+  color: #facc15; /* yellow highlight */
+}
+
+/* Hamburger icon hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color:black;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+  /* Open state */
+  .nav-links.open {
+    max-height: 500px; /* enough to show all links */
+  }
+
+  .nav-links li {
+    padding: 1rem;
+    text-align: center;
+  }
+}

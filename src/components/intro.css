@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;500;600&display=swap');
+
+.intro-container {
+  min-height: 100vh;
+  width: 100%;
+  background: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.intro-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(248, 212, 122, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(248, 212, 122, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.intro-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+.logo-section {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 3rem;
+  animation: logoEntrance 1.5s ease-out;
+}
+.img123{
+  width: 140px;
+  height: 140px;
+   border-radius: 50%;
+}
+.logo-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(248, 212, 122, 0.1) 0%, rgba(248, 212, 122, 0.05) 100%);
+  border: 2px solid #F8D47A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 
+    0 0 30px rgba(248, 212, 122, 0.3),
+    inset 0 0 30px rgba(248, 212, 122, 0.1);
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 900;
+  color: #F8D47A;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(248, 212, 122, 0.5);
+}
+
+.logo-rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+}
+
+.ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(248, 212, 122, 0.2);
+  border-radius: 50%;
+  animation: ringExpand 3s ease-out infinite;
+}
+
+.ring-1 {
+  width: 160px;
+  height: 160px;
+  animation-delay: 0s;
+}
+
+.ring-2 {
+  width: 180px;
+  height: 180px;
+  animation-delay: 1s;
+}
+
+.ring-3 {
+  width: 200px;
+  height: 200px;
+  animation-delay: 2s;
+}
+
+.company-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: #F8D47A;
+  margin: 0 0 1rem 0;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  animation: slideInFromLeft 1s ease-out 0.3s both;
+}
+
+.name-part {
+  display: inline-block;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.name-divider {
+  width: 2px;
+  height: 40px;
+  background: linear-gradient(to bottom, transparent, #F8D47A, transparent);
+  display: inline-block;
+}
+
+.tagline-container {
+  margin: 3rem 0;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tagline {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #F8D47A;
+  margin: 0;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.cursor {
+  display: inline-block;
+  margin-left: 4px;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+
+.cursor.visible {
+  opacity: 1;
+}
+
+.divider-line {
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #F8D47A, transparent);
+  margin: 3rem auto;
+  animation: expandWidth 1.5s ease-out 1s both;
+}
+
+.cta-section {
+  margin: 3rem 0;
+  animation: fadeIn 1s ease-out 1.5s both;
+}
+
+.cta-button {
+  background: transparent;
+  border: 2px solid #F8D47A;
+  color: #F8D47A;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 1rem 3rem;
+  border-radius: 0;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: #F8D47A;
+  transition: left 0.4s ease;
+  z-index: -1;
+}
+
+.cta-button:hover::before {
+  left: 0;
+}
+
+.cta-button:hover {
+  color: #000000;
+  box-shadow: 0 0 30px rgba(248, 212, 122, 0.5);
+}
+
+.button-arrow {
+  font-size: 1.5rem;
+  transition: transform 0.4s ease;
+}
+
+.cta-button:hover .button-arrow {
+  transform: translateX(10px);
+}
+
+.stats-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 5rem;
+  flex-wrap: wrap;
+  animation: fadeInUp 1s ease-out 2s both;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #F8D47A;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 20px rgba(248, 212, 122, 0.3);
+}
+
+.stat-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: rgba(248, 212, 122, 0.7);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, rgba(248, 212, 122, 0.3), transparent);
+}
+
+.particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #F8D47A;
+  border-radius: 50%;
+  opacity: 0;
+  animation: particleFloat linear infinite;
+  box-shadow: 0 0 10px rgba(248, 212, 122, 0.8);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes logoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-180deg);
+  }
+  60% {
+    transform: scale(1.1) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 
+      0 0 30px rgba(248, 212, 122, 0.3),
+      inset 0 0 30px rgba(248, 212, 122, 0.1);
+  }
+  50% {
+    box-shadow: 
+      0 0 50px rgba(248, 212, 122, 0.5),
+      inset 0 0 40px rgba(248, 212, 122, 0.2);
+  }
+}
+
+@keyframes ringExpand {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.5);
+  }
+}
+
+@keyframes expandWidth {
+  from {
+    width: 0;
+  }
+  to {
+    width: 200px;
+  }
+}
+
+@keyframes particleFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(100vh) translateX(0);
+  }
+  10% {
+    opacity: 0.5;
+  }
+  90% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100vh) translateX(100px);
+  }
+}
+
+@media (max-width: 768px) {
+  .company-name {
+    font-size: 2rem;
+    letter-spacing: 4px;
+    gap: 1rem;
+  }
+  
+  .name-divider {
+    height: 25px;
+  }
+  
+  .tagline {
+    font-size: 1.2rem;
+  }
+  
+  .logo-circle {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .logo-text {
+    font-size: 2rem;
+  }
+  
+  .stat-number {
+    font-size: 1.8rem;
+  }
+  
+  .stat-label {
+    font-size: 0.7rem;
+  }
+  
+  .stats-section {
+    gap: 1.5rem;
+  }
+  
+  .cta-button {
+    padding: 0.8rem 2rem;
+    font-size: 0.9rem;
+  }
+}
